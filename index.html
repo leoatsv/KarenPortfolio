@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karen Zhang — Electrical Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Karen Zhang, Electrical Engineering at Brown University, Class of 2029: robotics, PCB design, CAD, and making.">
+<style>
+  :root{
+    --ink:#1d1a16; --muted:#5c554b; --bg:#faf7f2; --card:#ffffff;
+    --accent:#8a3324; --accent2:#c96f4a; --line:#e7ded2; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  h1,h2,h3,.nav{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  a{color:var(--accent)}
+  .nav{position:sticky;top:0;background:rgba(250,247,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+  .nav-inner{max-width:1080px;margin:auto;padding:.7rem 1.2rem;display:flex;flex-wrap:wrap;gap:1.1rem;align-items:center}
+  .nav b{margin-right:auto;letter-spacing:.02em}
+  .nav a{color:var(--ink);text-decoration:none;font-size:.92rem}
+  .nav a:hover{color:var(--accent)}
+  main{max-width:1080px;margin:auto;padding:0 1.2rem 4rem}
+  header.hero{padding:4.5rem 0 2.5rem;text-align:center}
+  header.hero h1{font-size:clamp(2.4rem,6vw,4rem);margin:0 0 .4rem}
+  header.hero p{font-size:1.2rem;color:var(--muted);margin:.2rem 0 1.6rem;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  header.hero img{width:100%;max-height:520px;object-fit:cover;border-radius:var(--radius);box-shadow:0 10px 30px rgba(0,0,0,.14)}
+  section{padding:2.6rem 0 0}
+  section>h2{font-size:1.9rem;margin:0 0 .3rem;border-bottom:3px solid var(--accent2);display:inline-block;padding-bottom:.25rem}
+  .meta{color:var(--muted);font-style:italic;margin:.5rem 0 1rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.6rem;margin:1.2rem 0;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1.2rem 0}
+  .gallery figure{margin:0}
+  .gallery img{width:100%;height:260px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line);display:block}
+  .gallery figcaption{font-size:.88rem;color:var(--muted);padding:.45rem .15rem 0;font-style:italic}
+  ul{padding-left:1.25rem} li{margin:.35rem 0}
+  ol li{margin:.6rem 0}
+  .skills{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none}
+  .skills li{background:#f3e9dd;border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.92rem;font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  .grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+  footer{border-top:1px solid var(--line);margin-top:3.5rem;padding:2.2rem 0 3rem;text-align:center}
+  footer h2{border:none}
+  .contact{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:1.05rem}
+  @media(max-width:640px){.gallery img{height:210px}}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="nav-inner">
+  <b>Karen Zhang</b>
+  <a href="#about">About</a><a href="#brics">BRICS</a><a href="#soundboard">Soundboard</a>
+  <a href="#soundboard-v2">Soundboard v.2</a><a href="#first">FIRST Robotics</a>
+  <a href="#other">Other Projects</a><a href="#contact">Contact</a>
+</div></nav>
+
+<main>
+<header class="hero">
+  <h1>Karen Zhang</h1>
+  <p>Electrical Engineering @ Brown University, Class of ’29</p>
+  <img src="assets/img-000.jpg" alt="Karen Zhang at work">
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>Hello! My name is Karen and I am a second-year undergraduate student at Brown University studying Electrical Engineering. I love tinkering and robotics, and have experience with CAD, PCB schematic and layout design, computer programming, and soldering. At Brown, I work in the student-run makerspace, called the Brown Design Workshop (BDW), where I teach workshops on machinery, and I’m also involved in the FSAE Car Team, where I have worked on electronics, composites, and powertrain!</p>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/img-001.jpg" alt="Soldering a custom PCB at the Brown Design Workshop"><figcaption>Soldering my first custom PCB on shift at the BDW!</figcaption></figure>
+    <figure><img src="assets/img-002.jpg" alt="Carbon fiber layup for a rear wing"><figcaption>Doing a carbon fiber layup for a rear wing aerodynamic element for car team!</figcaption></figure>
+    <figure><img src="assets/img-003.jpg" alt="Handheld fan project"><figcaption>Finished soldering my handheld fan, only to realize I couldn’t test it because I left the batteries at home…</figcaption></figure>
+  </div>
+</section>
+
+<section id="brics">
+  <h2>1 · Brown Interaction Capture System (BRICS)</h2>
+  <p class="meta">Interactive 3D Vision &amp; Learning Lab (IVL), Prof. Srinath Sridhar · June 2026 – Present</p>
+  <div class="card">
+    <h3>About BRICS</h3>
+    <ul>
+      <li>Part of a human-robot interaction lab that uses multi-camera rigs to capture time-synced data</li>
+      <li>Generate point clouds and apply Gaussian splatting to render a 4D model (3D across time) of a scene</li>
+    </ul>
+    <h3>Responsibilities</h3>
+    <ul>
+      <li>Designed a custom PCB for dual-colored LED control using bipolar junction transistors (NPN) in KiCad</li>
+      <li>Soldered and assembled 20+ devices</li>
+      <li>Troubleshoot and repair broken devices</li>
+    </ul>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/img-004.jpg" alt="Camera rig setup for data capture"><figcaption>Camera rig setup for data capture</figcaption></figure>
+    <figure><img src="assets/img-005.jpg" alt="Real imagery of a 3D scenario"><figcaption>Real imagery of 3D scenario</figcaption></figure>
+    <figure><img src="assets/img-006.jpg" alt="Point cloud model of a scenario"><figcaption>Point cloud model of scenario</figcaption></figure>
+  </div>
+  <h3>Data Capture &amp; Anatomy</h3>
+  <p>Each BRIC packs a camera (ELP USB, wide angle), a Radxa Zero single-board computer, PiSugar 3W power management, a rechargeable 3.7V LiPo battery, power button, status LED, and an articulation mount inside its encasing — plus a GPS sensor and WiFi antenna (not pictured).</p>
+  <div class="gallery">
+    <figure><img src="assets/img-007.jpg" alt="Custom LED PCB"><figcaption>Custom LED PCB</figcaption></figure>
+    <figure><img src="assets/img-009.jpg" alt="Half-assembled BRICS device"><figcaption>Half-assembled BRICS</figcaption></figure>
+    <figure><img src="assets/img-010.jpg" alt="Anatomy of a BRIC"><figcaption>Anatomy of a BRIC</figcaption></figure>
+  </div>
+</section>
+
+<section id="soundboard">
+  <h2>2 · Soundboard v.1</h2>
+  <p class="meta">June 2026 – July 2026</p>
+  <p>My friends at Brown have unique vocal stims, so I wanted to capture some of them in a soundboard!</p>
+  <div class="card">
+    <h3>Design Constraints</h3>
+    <ul>
+      <li>Housing that fits 3 AA battery pack, rocker switch, speaker, 12 tact buttons, 1 LED</li>
+      <li>Serviceability of soundboard internals (removable batteries, access to micro SD card, repairable)</li>
+      <li>Ability to play 12 unique and custom sounds</li>
+    </ul>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/img-011.jpg" alt="CAD of exploded view in Onshape"><figcaption>CAD of exploded view in Onshape</figcaption></figure>
+    <figure><img src="assets/img-012.jpg" alt="Inside the lid of the box before soldering"><figcaption>Inside the lid of the box before soldering (press-fit buttons!)</figcaption></figure>
+    <figure><img src="assets/img-013.jpg" alt="Final soundboard product"><figcaption>Final product!</figcaption></figure>
+    <figure><img src="assets/img-014.jpg" alt="Soundboard components"><figcaption>4.5V battery pack, tact buttons, DFPlayer Mini, red LED</figcaption></figure>
+  </div>
+
+  <h3>Building &amp; Testing</h3>
+  <div class="card">
+    <h3>Build Steps</h3>
+    <ol>
+      <li>CAD press-fit housing around 12 tact buttons with slots for rocker switch &amp; LED</li>
+      <li>Design 2 switch-resistor ladders to ADKEY_1 &amp; ADKEY_2 pins on the DFPlayer Mini Module, which drives the audio</li>
+      <li>Record MP3 audio files and use FAT32 format naming convention on SD card</li>
+      <li>Solder LED-resistor branch &amp; turn circuit on to test PWR through DFPlayer</li>
+      <li>Solder all GND nodes, then live nodes together on the buttons, attach the speaker</li>
+      <li>Test the soundboard!</li>
+    </ol>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/img-015.jpg" alt="Soundboard wiring with E24 resistors"><figcaption>Rocker switch, E24 series resistors, GND chain (black wires), 3W 8Ω speaker</figcaption></figure>
+    <figure><img src="assets/img-017.jpg" alt="Testing the LED-resistor branch"><figcaption>Testing the LED-resistor branch</figcaption></figure>
+  </div>
+
+  <h3>Process &amp; Learning</h3>
+  <div class="card">
+    <h3>Special Design Considerations</h3>
+    <ul>
+      <li>Orientation of buttons (which rails are connected vs separated)</li>
+      <li>DFPlayer parses SD card via File Allocation Table (FAT32)</li>
+      <li>DFPlayer multiplexes button signal via a voltage divider on ADKEY mode</li>
+      <li>Voltage divider uses E24 standard resistor values to handle discrete key functions (logarithmic scale)</li>
+    </ul>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/img-018.jpg" alt="Preliminary circuit planning"><figcaption>Preliminary circuit planning</figcaption></figure>
+    <figure><img src="assets/img-019.jpg" alt="Final working soundboard"><figcaption>Final working product!</figcaption></figure>
+  </div>
+</section>
+
+<section id="soundboard-v2">
+  <h2>3 · Soundboard v.2 – Custom PCB</h2>
+  <p class="meta">June 2026 – July 2026</p>
+  <div class="gallery">
+    <figure><img src="assets/img-020.jpg" alt="Schematic design in KiCad"><figcaption>Schematic design in KiCad</figcaption></figure>
+    <figure><img src="assets/img-021.jpg" alt="Top preview rendered by JLC PCB"><figcaption>Top preview rendered by JLC PCB</figcaption></figure>
+    <figure><img src="assets/img-022.jpg" alt="Bottom preview rendered by JLC PCB"><figcaption>Bottom preview rendered by JLC PCB</figcaption></figure>
+    <figure><img src="assets/img-023.jpg" alt="Final working PCB"><figcaption>Final working PCB!</figcaption></figure>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/img-024.jpg" alt="3D preview in KiCad"><figcaption>3D preview in KiCad</figcaption></figure>
+    <figure><img src="assets/img-025.jpg" alt="Physical board from JLC with buttons"><figcaption>Physical board from JLC + buttons</figcaption></figure>
+    <figure><img src="assets/img-026.jpg" alt="Redesigned housing lid"><figcaption>Redesigned housing lid</figcaption></figure>
+  </div>
+  <div class="card">
+    <h3>Design Constraints</h3>
+    <ul>
+      <li>Abide by KiCad’s Design Rules Check (DRC)</li>
+      <li>Fit similar form factor to original soundboard</li>
+      <li>Include all of the features from original design (status LED, switch, voltage divider)</li>
+      <li>Incorporate ground pour for heat and interference protection</li>
+    </ul>
+    <h3>Skills</h3>
+    <ul class="skills">
+      <li>CAD (Onshape)</li><li>3D Printing (Bambu Lab A1 &amp; P1S)</li><li>Circuits &amp; Signals</li>
+      <li>PCB Schematic and Layout Design (KiCad)</li><li>Soldering (THT)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="first">
+  <h2>4 · FIRST Robotics</h2>
+  <p class="meta">Aug 2021 – May 2025</p>
+  <div class="card">
+    <p>Wired 3 FIRST Robotics Competition robots, with components like:</p>
+    <ul>
+      <li>Power Distribution Hub (PDH)</li>
+      <li>RoboRIO Reconfigurable Controller</li>
+      <li>Orange Pis &amp; ArduCams</li>
+      <li>Brushless DC Motors</li>
+      <li>Radio and Switch</li>
+    </ul>
+    <h3>Skills</h3>
+    <ul>
+      <li>CAN devices diagram</li>
+      <li>General wire connecting (soldering, crimping, etc.)</li>
+      <li>Appropriate cable management</li>
+      <li>Wire gauge evaluation</li>
+    </ul>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/img-027.jpg" alt="2025 FIRST Robotics robot"><figcaption>Our 2025 robot!</figcaption></figure>
+    <figure><img src="assets/img-028.jpg" alt="Fully wired and cable managed PDH"><figcaption>Fully wired and cable managed PDH</figcaption></figure>
+    <figure><img src="assets/img-029.jpg" alt="Robot wiring detail"><figcaption>Wiring detail</figcaption></figure>
+  </div>
+  <h3>Wiring Diagrams</h3>
+  <p>Comprehensive wiring diagrams including the CAN bus, high power chain, low power chain, and Pi and Arducam devices.</p>
+  <div class="gallery">
+    <figure><img src="assets/img-030.jpg" alt="CAN bus wiring diagram"><figcaption>CAN Bus, including all motors, encoders, and CAN based devices</figcaption></figure>
+    <figure><img src="assets/img-031.jpg" alt="High power wiring diagram"><figcaption>High Power devices receiving 12V from the PDH</figcaption></figure>
+  </div>
+</section>
+
+<section id="other">
+  <h2>5 · Other Projects</h2>
+  <div class="grid3">
+    <div class="card">
+      <h3>Gibson-Style Electric Guitar</h3>
+      <p class="meta">Work in Progress</p>
+      <ul>
+        <li>Custom circuit featuring potentiometers, capacitors, 3-way switch, output jack</li>
+        <li>Designed in SolidWorks</li>
+        <li>Plan to CNC cut wood parts</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>FSAE Exhaust System</h3>
+      <p class="meta">Work in Progress</p>
+      <ul>
+        <li>Custom exhaust manifold for a Formula-style internal combustion car</li>
+        <li>1D CFD simulations for optimal primary lengths</li>
+        <li>Preliminary Design Review</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Handheld Fan</h3>
+      <p class="meta">July 2026</p>
+      <ul>
+        <li>Housing designed in Onshape and 3D printed</li>
+        <li>12V DC-motor-driven fan, powered by 3 1.5V AA batteries</li>
+      </ul>
+    </div>
+  </div>
+  <div class="gallery">
+    <figure><img src="assets/img-032.jpg" alt="Electric guitar project"><figcaption>Gibson-style electric guitar</figcaption></figure>
+    <figure><img src="assets/img-033.jpg" alt="FSAE exhaust system"><figcaption>FSAE exhaust system</figcaption></figure>
+    <figure><img src="assets/img-035.jpg" alt="Handheld fan"><figcaption>Handheld fan</figcaption></figure>
+    <figure><img src="assets/img-036.jpg" alt="Other project work"><figcaption>Project work</figcaption></figure>
+  </div>
+</section>
+
+<footer id="contact">
+  <h2>Thanks for reading!</h2>
+  <p class="contact">
+    Email: <a href="mailto:karen_m_zhang@brown.edu">karen_m_zhang@brown.edu</a><br>
+    Phone: +1 (650) 906-0833
+  </p>
+  <div class="gallery">
+    <figure><img src="assets/img-037.jpg" alt="Machining a link cap"><figcaption>Joys of machining a link cap!</figcaption></figure>
+    <figure><img src="assets/img-038.jpg" alt="Setting up a new vinyl cutter in the BDW"><figcaption>Setting up a new vinyl cutter in the BDW</figcaption></figure>
+    <figure><img src="assets/img-039.jpg" alt="Suited up to CNC carbon fiber"><figcaption>Suited up to CNC carbon fiber</figcaption></figure>
+  </div>
+</footer>
+</main>
+</body>
+</html>
